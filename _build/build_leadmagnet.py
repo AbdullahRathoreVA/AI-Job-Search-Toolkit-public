@@ -18,10 +18,10 @@ GREY = colors.HexColor("#555555")
 st = getSampleStyleSheet()
 H1 = ParagraphStyle("H1", parent=st["Heading1"], textColor=NAVY, fontSize=20, spaceAfter=4)
 PNUM = ParagraphStyle("PNUM", parent=st["Normal"], textColor=ACCENT, fontSize=11,
-                      fontName="Helvetica-Bold", spaceBefore=8, spaceAfter=1)
+                      fontName="Helvetica-Bold", spaceBefore=12, spaceAfter=6, leading=14)
 PTEXT = ParagraphStyle("PTEXT", parent=st["Normal"], fontSize=10, leading=13.5,
-                       textColor=colors.HexColor("#222222"), spaceAfter=2,
-                       backColor=LIGHT, borderPadding=(5, 5, 5, 5))
+                       textColor=colors.HexColor("#222222"), spaceBefore=4, spaceAfter=4,
+                       backColor=LIGHT, borderPadding=(6, 6, 6, 6))
 BODY = ParagraphStyle("BODY", parent=st["Normal"], fontSize=10.5, leading=15, spaceAfter=6,
                       textColor=colors.HexColor("#222222"))
 NOTE = ParagraphStyle("NOTE", parent=st["Normal"], fontSize=9, leading=12, textColor=GREY, spaceAfter=4)

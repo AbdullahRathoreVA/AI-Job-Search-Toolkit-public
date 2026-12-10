@@ -15,9 +15,9 @@ GOLD = colors.HexColor("#E0A93B"); LIGHT = colors.HexColor("#EAF1F8"); GREY = co
 st = getSampleStyleSheet()
 H1 = ParagraphStyle("H1", parent=st["Heading1"], textColor=NAVY, fontSize=22, spaceAfter=4, alignment=TA_CENTER)
 SUB = ParagraphStyle("SUB", parent=st["Normal"], fontSize=12, textColor=ACCENT, alignment=TA_CENTER, spaceAfter=12)
-PNUM = ParagraphStyle("PNUM", parent=st["Normal"], textColor=ACCENT, fontSize=11, fontName="Helvetica-Bold", spaceBefore=8, spaceAfter=1)
+PNUM = ParagraphStyle("PNUM", parent=st["Normal"], textColor=ACCENT, fontSize=11, fontName="Helvetica-Bold", spaceBefore=12, spaceAfter=6, leading=14)
 PTEXT = ParagraphStyle("PTEXT", parent=st["Normal"], fontSize=9.5, leading=13, textColor=colors.HexColor("#222"),
-                       spaceAfter=2, backColor=LIGHT, borderPadding=(5, 5, 5, 5))
+                       spaceBefore=4, spaceAfter=4, backColor=LIGHT, borderPadding=(6, 6, 6, 6))
 BODY = ParagraphStyle("BODY", parent=st["Normal"], fontSize=10.5, leading=15, spaceAfter=6, textColor=colors.HexColor("#222"))
 NOTE = ParagraphStyle("NOTE", parent=st["Normal"], fontSize=9, leading=12, textColor=GREY, spaceAfter=4)
 

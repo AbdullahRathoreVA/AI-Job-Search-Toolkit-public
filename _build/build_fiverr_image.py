@@ -77,10 +77,8 @@ d.line([(W * 0.2, 1600), (W * 0.8, 1600)], fill=ACCENT, width=6)
 d.text((W / 2, 1720), "Copy. Paste. Get Hired.", font=ImageFont.truetype(FB, 78),
        fill=WHITE, anchor="mm")
 # author placeholder
-d.text((W / 2, H - 230), "ABDULLAH RATHORE", font=ImageFont.truetype(FB, 64),
+d.text((W / 2, H - 190), "ABDULLAH RATHORE", font=ImageFont.truetype(FB, 68),
        fill=GOLD, anchor="mm")
-d.text((W / 2, H - 150), "(edit this to your author name)", font=ImageFont.truetype(FR, 40),
-       fill=(150, 165, 190), anchor="mm")
 img.save(os.path.join(OUT, "KDP_kindle_cover.png"), quality=95)
 print("Saved KDP_kindle_cover.png")
 print("done")
