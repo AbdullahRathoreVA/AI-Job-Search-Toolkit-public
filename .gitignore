@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+_build/tmp_img/
+_build/tmp_frames/
